@@ -1,1 +1,1 @@
-https://github.com/pratham-beep/stretch-reminder
+https://github.com/prathamapandey30-beep/stretch_reminder
